@@ -81,6 +81,7 @@ return [
 			'type'       => 'css_editor',
 			'heading'    => esc_html__( 'CSS box', 'js_composer' ),
 			'param_name' => 'css',
+			'settings'   => [ 'responsive' => true ],
 			'group'      => esc_html__( 'Design Options', 'js_composer' ),
 		],
 	],
